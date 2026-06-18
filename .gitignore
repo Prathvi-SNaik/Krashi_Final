@@ -1,0 +1,21 @@
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Python virtual environments
+flask-backend/venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Environment files
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
